@@ -8,6 +8,14 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/229c3374-6118-4989-b3bd-7770ce93651d)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8c4f2839-cedb-49a3-aeb6-fbf2e2a48d86)
 
+4.Created the first node.js code in VS 
+5.Then created a function name Createserver and printed the output
+
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/91b37b91-dce6-4ac8-acc6-ccd153e8c21d)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/ef3825cc-f255-407e-a3c9-b1382dffc4a9)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/baedab9d-a589-4d4d-bf18-d989e8ac8522)
+
+
 
 
   
