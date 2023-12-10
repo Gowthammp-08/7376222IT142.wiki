@@ -3,12 +3,15 @@ Welcome to the 7376222IT142 wiki!
 ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 10.12.2023(SUNDAY) and 11.12.2023.
 
 1.Started with an introduction session about the course
+
 2.Created the GitHub account with my personal Mail 
+
 3.Installed the Node.js in my system
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/229c3374-6118-4989-b3bd-7770ce93651d)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8c4f2839-cedb-49a3-aeb6-fbf2e2a48d86)
 
 4.Created the first node.js code in VS 
+
 5.Then created a function name Createserver and printed the output
 
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/91b37b91-dce6-4ac8-acc6-ccd153e8c21d)
