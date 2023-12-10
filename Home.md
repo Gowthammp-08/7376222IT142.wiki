@@ -15,6 +15,11 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/ef3825cc-f255-407e-a3c9-b1382dffc4a9)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/baedab9d-a589-4d4d-bf18-d989e8ac8522)
 
+6.Angular 
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/c7c473fd-f2c5-4668-9d24-6a4172c98ba7)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/13066cd2-9ace-4d49-bd30-4541646652a8)
+
+
 
 
 
