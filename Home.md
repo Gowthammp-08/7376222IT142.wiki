@@ -6,6 +6,7 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 2.Created the GitHub account with my personal Mail 
 3.Installed the Node.js in my system
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/229c3374-6118-4989-b3bd-7770ce93651d)
+
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8c4f2839-cedb-49a3-aeb6-fbf2e2a48d86)
 
 
