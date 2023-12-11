@@ -44,6 +44,10 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 12.retrived my ins data using the command find()
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8e7d6ee5-a341-4f4c-a16b-153c2fcd5424)
 
+13.creted a new directory as nodejs-express-mongodb
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/7cd985fc-b76b-4c92-8321-bd535a08e4cf)
+
+
 
 
 
