@@ -18,18 +18,18 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/ef3825cc-f255-407e-a3c9-b1382dffc4a9)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/baedab9d-a589-4d4d-bf18-d989e8ac8522)
 
-6.Angular 
+6.Angular directory created process
 
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/d07ac11b-28f7-49c4-8d98-e223754d9b8c)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/c7c473fd-f2c5-4668-9d24-6a4172c98ba7)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/13066cd2-9ace-4d49-bd30-4541646652a8)
 
-7.express
+7.express directory created process
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/d2b795ad-3cac-4908-8c7d-640ea69e3186)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/2e893b0f-f6a3-4a1a-8f47-0a574cd8355f)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8f537110-d528-4ef7-84e2-aad8a1cc336b)
 
-8.git version
+8.check the git version
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/52e6d609-4def-4dd7-830e-1629354be7bd)
 
 9.Installed Mango DB
@@ -53,6 +53,22 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 15.created another directory named SERVER.JS and inserted the code from the above mentioned website at point "13", after running the code obtained the Output.
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/f2f6a733-50b8-474a-9704-36a4ea454576)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/dcd0494a-a9a0-4483-b973-ceabb627cffe)
+
+16.By following the steps from the given link at point "13",created directory and then inserted the code into the directory in this order
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/6ab734ca-4561-48b9-9664-3f71de9a96e0)
+
+17. inserted new code(Taken from internet) into the server.js(changed the code which was added in point "15") and got the OUTPUT as 
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/a51a44a4-44dc-4e26-b9e4-90011a805459)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/49f06173-def3-4c7b-b4de-eea92b5183c6)
+
+postman
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8f266841-003b-401b-a2f0-a0d6b07b8e12)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/d8a48b2a-a6e9-4ca9-93e5-73c044e733b7)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/b3451e0d-efa2-47bc-bac9-f6229f5cd40d)
+
+
+ 
+
 
 
 
