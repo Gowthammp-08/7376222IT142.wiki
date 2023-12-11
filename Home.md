@@ -12,7 +12,7 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 
 4.Created the first node.js code in VS 
 
-5.Then created a function name Createserver and printed the output
+5.Then created a function name Createserver and displayed the output
 
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/91b37b91-dce6-4ac8-acc6-ccd153e8c21d)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/ef3825cc-f255-407e-a3c9-b1382dffc4a9)
@@ -30,6 +30,9 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 
 8.git version
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/52e6d609-4def-4dd7-830e-1629354be7bd)
+
+9.Installed Mango DB
+
 
 
 
