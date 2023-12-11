@@ -1,16 +1,16 @@
 Welcome to the 7376222IT142 wiki!
 
-ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 10.12.2023(SUNDAY) and 11.12.2023.
+ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 10.12.2023 and 11.12.2023(2 days).
 
-1.Started with an introduction session about the course
+1.Started with an introduction session about the course and Began the course
 
-2.Created the GitHub account with my personal Mail 
+2.Created the GitHub account with our personal Mail and stated Documenting our sessions
 
 3.Installed the Node.js in my system
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/229c3374-6118-4989-b3bd-7770ce93651d)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8c4f2839-cedb-49a3-aeb6-fbf2e2a48d86)
 
-4.Created the first node.js code in VS 
+4.Built the first node.js code in VS 
 
 5.Then created a function name Createserver and displayed the output
 
@@ -44,8 +44,16 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 12.retrived my ins data using the command find()
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8e7d6ee5-a341-4f4c-a16b-153c2fcd5424)
 
-13.creted a new directory as nodejs-express-mongodb
+13.creted a new directory as nodejs-express-mongodb by using the commands from("https://www.bezkoder.com/node-express-mongodb-crud-rest-api/")
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/7cd985fc-b76b-4c92-8321-bd535a08e4cf)
+
+14.Inside the directory created few files with these commands
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/14e4dcc3-6eda-46bb-b384-cfdcd797775b)
+
+15.created another directory named SERVER.JS and inserted the code from the above mentioned website at point "13", after running the code obtained the Output.
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/f2f6a733-50b8-474a-9704-36a4ea454576)
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/dcd0494a-a9a0-4483-b973-ceabb627cffe)
+
 
 
 
