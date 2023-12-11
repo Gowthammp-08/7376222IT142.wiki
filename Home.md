@@ -29,11 +29,12 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/2e893b0f-f6a3-4a1a-8f47-0a574cd8355f)
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8f537110-d528-4ef7-84e2-aad8a1cc336b)
 
-
 8.git version
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/52e6d609-4def-4dd7-830e-1629354be7bd)
 
 9.Installed Mango DB
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/16532b67-57ed-4de4-97ff-adfd36f9ed43)
+
 
 
 
