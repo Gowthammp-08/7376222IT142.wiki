@@ -35,6 +35,15 @@ ONE CREDIT COURSE on "22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT" by 1
 9.Installed Mango DB
 ![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/16532b67-57ed-4de4-97ff-adfd36f9ed43)
 
+10.In mongodb created a collection using this command
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/66780fe1-a7db-4fcc-bcb7-560d97a8dd19)
+
+11.Inserted my first data inside my collection
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/c2a8573c-99c3-46dd-8b67-ee947335e923)
+
+12.retrived my ins data using the command find()
+![image](https://github.com/Gowthammp-08/7376222IT142/assets/153415918/8e7d6ee5-a341-4f4c-a16b-153c2fcd5424)
+
 
 
 
